@@ -1,0 +1,8 @@
+Отклики на вакансию (данные выдуманы)
+
+Иван Иванов, +7 (900) 000-00-01, ivan@example.com, портфолио https://example.ru/ivan
+Мария Петрова, 8 900 000 00 02, Maria.Petrova@Example.RU, дата отклика 01.12.2026
+Офис компании: 8 (495) 000-00-03, www.example.com
+Повторный отклик Ивана: 79000000001, ivan@example.com
+Менеджер в Лондоне: +44 20 7946 0958
+Связь: Telegram @ivan_petrov, https://wa.me/79000000002, instagram.com/maria.photo
